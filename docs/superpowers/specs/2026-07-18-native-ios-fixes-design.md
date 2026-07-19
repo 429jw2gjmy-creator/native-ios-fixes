@@ -1,7 +1,7 @@
 # Native iOS Fixes — Design Spec
 
 **Date:** 2026-07-18  
-**Status:** Draft for user review  
+**Status:** Approved — implemented  
 **Location:** `~/projects/systems/native-ios-fixes`  
 **Zone:** systems  
 
