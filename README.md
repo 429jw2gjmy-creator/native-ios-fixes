@@ -81,22 +81,25 @@ See [docs/contributing.md](docs/contributing.md) and [docs/fix-template.md](docs
 
 ## Develop
 
-Requires **full Xcode** (not Command Line Tools alone). Point the active developer directory at Xcode, then:
-
 ```bash
 cd ~/projects/systems/native-ios-fixes
 swift build
 swift test
-```
-
-Without Xcode, you can still validate layout:
-
-```bash
+# or layout-only:
 ./scripts/verify-structure.sh
 ```
 
-GitHub Actions (`.github/workflows/ci.yml`) runs `swift build` / `swift test` on `macos-latest` with Xcode.
-## License
+**Local note:** Command Line Tools alone can fail to link `Package.swift` (`PackageDescription` symbol error) even on CLT 16.4. Use **full Xcode** (`xcode-select -s /Applications/Xcode.app`) for local builds, or rely on CI.
+
+**CI:** GitHub Actions on `macos-latest` runs `swift build` + `swift test` and is green on `main`.
+
+### Install from GitHub
+
+```swift
+dependencies: [
+    .package(url: "https://github.com/429jw2gjmy-creator/native-ios-fixes.git", from: "0.1.0"),
+],
+```## License
 
 MIT — see [LICENSE](LICENSE).
 
