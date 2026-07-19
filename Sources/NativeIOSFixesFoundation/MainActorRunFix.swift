@@ -23,7 +23,7 @@ public enum MainActorRunFix {
     public static func run<T: Sendable>(
         _ body: @MainActor @Sendable () throws -> T
     ) async rethrows -> T {
-        try await MainActor.run(body)
+        try await MainActor.run(body: body)
     }
 
     /// Schedules `body` on the main actor without waiting (fire-and-forget Task).
