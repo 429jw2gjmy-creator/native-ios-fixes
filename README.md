@@ -65,10 +65,16 @@ KeyboardLayoutGuideFix.pinBottom(of: inputBar, toKeyboardOf: view)
 #endif
 ```
 
-## Catalog
+## Catalog (11 fixes)
 
-See [docs/catalog.md](docs/catalog.md) for every shipped fix ID, status, and module.
+| Module | Highlights |
+|--------|------------|
+| Core | `FixMetadata`, status, platforms |
+| Foundation | Task.sleep cancellation, MainActor.run, URLSession cancellation |
+| SwiftUI | Keyboard dismiss scroll, NavigationStack backport, onChange backport, readable width |
+| UIKit | Keyboard layout guide, first-responder resign, safe-area insets |
 
+Full table: [docs/catalog.md](docs/catalog.md).
 ## Contributing
 
 See [docs/contributing.md](docs/contributing.md) and [docs/fix-template.md](docs/fix-template.md).

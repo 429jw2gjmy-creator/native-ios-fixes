@@ -24,4 +24,17 @@ final class TaskSleepCancellationTests: XCTestCase {
         let ok = await task.value
         XCTAssertFalse(ok)
     }
+
+    func testMainActorRunMetadata() {
+        XCTAssertEqual(MainActorRunFix.metadata.id, "foundation.main-actor-run")
+    }
+
+    func testMainActorRunReturnsValue() async {
+        let value = await MainActorRunFix.run { 42 }
+        XCTAssertEqual(value, 42)
+    }
+
+    func testURLSessionCancellationMetadata() {
+        XCTAssertEqual(URLSessionCancellationFix.metadata.id, "foundation.urlsession-cancellation")
+    }
 }

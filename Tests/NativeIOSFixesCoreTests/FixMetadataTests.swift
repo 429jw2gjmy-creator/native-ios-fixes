@@ -34,4 +34,11 @@ final class FixMetadataTests: XCTestCase {
         XCTAssertEqual(NativeIOSFixesCatalog.coreFixMetadata.status, .active)
         XCTAssertEqual(NativeIOSFixesCatalog.coreFixMetadata.id, "core.fix-metadata")
     }
+
+    func testCatalogHasExpandedSet() {
+        XCTAssertGreaterThanOrEqual(NativeIOSFixesCatalog.allFixIDs.count, 11)
+        XCTAssertTrue(NativeIOSFixesCatalog.allFixIDs.contains("foundation.main-actor-run"))
+        XCTAssertTrue(NativeIOSFixesCatalog.allFixIDs.contains("swiftui.onchange-backport"))
+        XCTAssertTrue(NativeIOSFixesCatalog.allFixIDs.contains("uikit.safe-area-insets"))
+    }
 }

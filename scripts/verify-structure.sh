@@ -13,8 +13,15 @@ required=(
   Sources/NativeIOSFixesCore/FixPlatform.swift
   Sources/NativeIOSFixesCore/Catalog.swift
   Sources/NativeIOSFixesFoundation/TaskSleepCancellationFix.swift
+  Sources/NativeIOSFixesFoundation/MainActorRunFix.swift
+  Sources/NativeIOSFixesFoundation/URLSessionCancellationFix.swift
   Sources/NativeIOSFixesSwiftUI/KeyboardDismissScrollFix.swift
+  Sources/NativeIOSFixesSwiftUI/NavigationStackBackportFix.swift
+  Sources/NativeIOSFixesSwiftUI/OnChangeBackportFix.swift
+  Sources/NativeIOSFixesSwiftUI/ReadableContentWidthFix.swift
   Sources/NativeIOSFixesUIKit/KeyboardLayoutGuideFix.swift
+  Sources/NativeIOSFixesUIKit/FirstResponderResignFix.swift
+  Sources/NativeIOSFixesUIKit/SafeAreaInsetsFix.swift
   Sources/NativeIOSFixes/Exports.swift
   Tests/NativeIOSFixesCoreTests/FixMetadataTests.swift
   Tests/NativeIOSFixesFoundationTests/TaskSleepCancellationTests.swift

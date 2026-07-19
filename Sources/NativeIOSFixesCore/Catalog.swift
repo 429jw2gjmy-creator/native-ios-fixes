@@ -8,11 +8,21 @@ public enum NativeIOSFixesCatalog {
         notes: "Canonical FixMetadata / FixStatus / FixPlatform types shared by all modules."
     )
 
-    /// IDs of starter fixes shipped in v1 (full detail lives in each domain module + docs/catalog.md).
-    public static let starterFixIDs: [String] = [
+    /// IDs of shipped fixes (detail lives in each domain module + docs/catalog.md).
+    public static let allFixIDs: [String] = [
         "core.fix-metadata",
         "foundation.task-sleep-cancellation",
+        "foundation.main-actor-run",
+        "foundation.urlsession-cancellation",
         "swiftui.keyboard-dismiss-scroll",
+        "swiftui.navigation-stack-backport",
+        "swiftui.onchange-backport",
+        "swiftui.readable-content-width",
         "uikit.keyboard-layout-guide",
+        "uikit.first-responder-resign",
+        "uikit.safe-area-insets",
     ]
+
+    /// Back-compat alias.
+    public static var starterFixIDs: [String] { allFixIDs }
 }
